@@ -12,7 +12,7 @@
         </div>
         <div class="news-item">
             <div class="news-date"><strong>Oct 11, 2026</strong></div>
-            <div class="news-content">I am honored to be selected as a Main Reviewer: Top Reviewer for NeurIPS 2026!</div>
+            <div class="news-content">I am honored to be selected as a NeurIPS 2026 Top Reviewer!</div>
         </div>
         <div class="news-item">
             <div class="news-date"><strong>Sep 15, 2026</strong></div>
