@@ -814,7 +814,7 @@
 
       <h3 style="margin-top:28px">Style-wise Graph-F1</h3>
       <p>
-        Models are stronger on Chibi / Realistic / Military and weaker on Sci-Fi / Fantasy / Chinese style — common visual distributions are easier than heavily stylized or culturally specific designs. Resolution itself is not monotonic: mid-range images already suffice.
+        Models are stronger on Chibi / Realistic / Military and weaker on Sci-Fi / Fantasy / Chinese style — common visual distributions are easier than heavily stylized or culturally specific designs.
       </p>
       <div class="card">
         <div class="table-wrap">
@@ -827,9 +827,23 @@
             <tbody>
               <tr><td>GPT-5.1</td><td>39.38</td><td>31.86</td><td>26.28</td><td>28.99</td><td>28.25</td><td>35.85</td><td>31.43</td></tr>
               <tr><td>Gemini 3 Pro</td><td>39.24</td><td>33.88</td><td>27.48</td><td>29.23</td><td>27.04</td><td>42.35</td><td>32.21</td></tr>
-              <tr><td>Qwen3-VL-32B</td><td>34.15</td><td>30.39</td><td>23.25</td><td>25.19</td><td>27.57</td><td>34.97</td><td>28.78</td></tr>
+              <tr><td>Qwen3-VL-32B</td><td>34.85</td><td>30.83</td><td>22.20</td><td>25.67</td><td>27.54</td><td>35.35</td><td>28.78</td></tr>
               <tr class="ours"><td>G-Cap-8B</td><td>37.35</td><td>31.99</td><td>26.80</td><td>28.84</td><td>30.00</td><td>38.45</td><td>31.45</td></tr>
               <tr class="ours"><td>G-Cap-32B</td><td>36.62</td><td>33.49</td><td>27.72</td><td>29.73</td><td>31.07</td><td>42.65</td><td>32.31</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <h3 style="margin-top:28px">Qwen3-VL-32B Graph-F1 by resolution</h3>
+      <div class="card">
+        <div class="table-wrap">
+          <table class="results">
+            <thead>
+              <tr><th>Model</th><th>384²–768²</th><th>768²–1280²</th><th>1280²–1792²</th><th>1792²–2304²</th><th>2304²–3840²</th><th>Avg</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Qwen3-VL-32B</td><td>30.43</td><td>29.30</td><td>27.91</td><td>27.69</td><td>29.32</td><td>28.78</td></tr>
             </tbody>
           </table>
         </div>
